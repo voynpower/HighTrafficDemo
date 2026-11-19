@@ -1,0 +1,19 @@
+# Dependencies
+    node_modules/
+    
+    # Build & Cache
+    dist/
+    build/
+    .turbo/
+    *.tsbuildinfo
+    
+    # Environment variables (절대
+    Git에 올리지 않기!)
+    .env
+    .env.local
+    .env.production
+
+    # Logs & OS
+    *.log
+    .DS_Store
+node_modules
