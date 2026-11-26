@@ -1,5 +1,5 @@
 {
-    "name": "nestjs-resilience-lab",
+    "name": "high-traffic-demo",
     "private": true,
     "scripts": {
         "dev": "turbo run dev",
