@@ -1,6 +1,6 @@
 import { Injectable } from "@nestjs/common";
 import { ConcurrencyStrategy } from "@lab/shared";
-import { PrismaService } from '../../prisma/prisma.service';
+import { PrismaService } from "src/prisma/prisma.service";
 import { CouponIssueResult, CouponStrategy } from "./coupon-strategy.interface";
 
 @Injectable()
@@ -30,7 +30,7 @@ export class NaiveCouponStrategy implements CouponStrategy {
                 select: {remainingStock: true}
             });
 
-            // 이벤트가 없거나 제고가 0 이하이면 품질 반환
+            // 이벤트가 없거나 제고가 0 이하이면 품절 반환
             if(!event || event.remainingStock <= 0) {
                 return {
                     status: 'SOLD_OUT',
