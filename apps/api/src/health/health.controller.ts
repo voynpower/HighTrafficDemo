@@ -1,6 +1,6 @@
 import { Controller, Get } from "@nestjs/common";
-import { PrismaService } from "src/prisma/prisma.service";
-import { RedisService } from "src/redis/redis.service";
+import { PrismaService } from '../prisma/prisma.service';
+import { RedisService } from '../redis/redis.service';
 
 // /api/health 엔드포인트 담당 컨트롤러
 @Controller('health')
@@ -38,7 +38,7 @@ export class HealthController {
                 redis: redisStatus,
             },
             uptimeSec: Math.floor(process.uptime()), // 서버 가동 시간(초)
-            timeStamp: new Date().toISOString(),
+            timestamp: new Date().toISOString(),
         }
     }
 }

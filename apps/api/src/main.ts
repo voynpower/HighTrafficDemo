@@ -8,7 +8,7 @@ async function bootstrap() {
 
   // Frontend(Redis(5173))에서 Backend(3001)로 요청할 수 있도로 Cors 허용
   app.enableCors({
-    origin: process.env.CORS_ORIGIN ?? 'http//localhost:5173',
+    origin: process.env.CORS_ORIGIN ?? 'http://localhost:5173',
     credentials: true,
   });
 

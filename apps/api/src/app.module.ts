@@ -4,6 +4,7 @@ import { PrismaModule } from './prisma/prisma.module';
 import { RedisModule } from './redis/redis.module';
 import {BullModule} from '@nestjs/bullmq';
 import { HealthController } from './health/health.controller';
+import { MetricsModule } from './metrics/metrics.module';
 
 @Module({
   imports: [
@@ -22,6 +23,7 @@ import { HealthController } from './health/health.controller';
     // 3. MySQL(Prisma) & Redis 전역 모듈 등록
     PrismaModule,
     RedisModule,
+    MetricsModule,
   ],
   // GET /api/health 라우트 등록
   controllers: [HealthController],
