@@ -1,6 +1,6 @@
 import { Injectable } from "@nestjs/common";
 import { ConcurrencyStrategy } from "@lab/shared";
-import { PrismaService } from "src/prisma/prisma.service";
+import { PrismaService } from '../../prisma/prisma.service';
 import { CouponIssueResult, CouponStrategy } from "./coupon-strategy.interface";
 
 @Injectable()
